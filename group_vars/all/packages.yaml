@@ -45,6 +45,7 @@ system_packages:
     - python3-docker
     - acpi
     - attr
+    - pahole
   monitoring:
     - htop
     - atop
