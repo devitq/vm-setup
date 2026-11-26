@@ -46,6 +46,7 @@ system_packages:
     - acpi
     - attr
     - pahole
+    - hwloc
   monitoring:
     - htop
     - atop
