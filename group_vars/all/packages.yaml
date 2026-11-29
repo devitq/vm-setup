@@ -48,6 +48,7 @@ system_packages:
     - pahole
     - hwloc
     - numactl
+    - pv
   monitoring:
     - htop
     - atop
